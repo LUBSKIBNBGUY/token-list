@@ -1,10 +1,10 @@
 {
   "name": "PancakeSwap Extended",
-  "timestamp": "2024-09-19T10:57:12.436Z",
+  "timestamp": "2026-12-17T08:51:11.086Z",
   "version": {
     "major": 2,
     "minor": 16,
-    "patch": 245
+    "patch": 246
   },
   "logoURI": "https://pancakeswap.finance/logo.png",
   "keywords": [
@@ -475,6 +475,14 @@
       "chainId": 56,
       "decimals": 18,
       "logoURI": "https://tokens.pancakeswap.finance/images/0x4131b87F74415190425ccD873048C708F8005823.png"
+    },
+    {
+      "name": "BNBGUY",
+      "symbol": "BNBGUY",
+      "address": "0x28f6267De2d654D407253aC41bffd24FD21ff985",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0x28f6267De2d654D407253aC41bffd24FD21ff985.png"
     },
     {
       "name": "Liquid Staking BNB",
